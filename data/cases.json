@@ -1,0 +1,88 @@
+{
+  "schema_version": "0.1.0",
+  "cases": [
+    {
+      "id": "canada-eha",
+      "title": "Canada's Enterprise Health Approach: from compliance reporting to service dialogue",
+      "period": "2022 onward",
+      "summary": "After major passport, immigration, and airport service disruptions, a team in the Office of the Chief Information Officer at the Treasury Board of Canada Secretariat developed a lighter, iterative service-oversight model. It combined a small set of operational indicators with departmental context and regular review, aiming to detect risk early and solve problems jointly rather than only judge compliance after the fact.",
+      "facts": [
+        {
+          "text": "In June 2022, the Prime Minister announced a ministerial task force focused initially on passport and immigration delays and airport congestion.",
+          "source_ids": ["canada-eha-teaching-case"],
+          "verification": "primary_case_verified"
+        },
+        {
+          "text": "The teaching case describes an initial focus on high-impact, high-risk services and quarterly collection of application volume, performance against service standards, backlog levels, and client satisfaction from a few key departments.",
+          "source_ids": ["canada-eha-teaching-case"],
+          "verification": "primary_case_verified"
+        },
+        {
+          "text": "Course slides reported a prototype covering 25 high-risk, high-impact services across 10 departments and the addition of qualitative departmental context. The primary teaching case emphasises a smaller initial set and phased expansion; the 25/10 figures should be cited to the course version until independently located in the case PDF.",
+          "source_ids": ["participant-course-notes", "canada-eha-teaching-case"],
+          "verification": "partially_verified_numeric_discrepancy"
+        },
+        {
+          "text": "The intended mechanism was iterative co-development: invite feedback, adjust indicators, and turn reviews into shared sense-making, early risk detection, and joint problem solving.",
+          "source_ids": ["canada-eha-teaching-case"],
+          "verification": "primary_case_verified"
+        }
+      ],
+      "practices": [
+        "Start with a contained minimum viable oversight system rather than a comprehensive reporting mandate.",
+        "Pair quantitative indicators with qualitative context and capacity-gap explanation.",
+        "Separate learning-oriented review from punitive judgement where the legal and accountability framework permits.",
+        "Treat operational data as an enterprise learning resource, not only evidence of compliance."
+      ],
+      "limits": [
+        "This is a teaching-case synthesis, not a controlled impact evaluation; improved trust or outcomes cannot be causally attributed without additional evidence.",
+        "The transferability of the model depends on Canadian federal accountability rules, staffing, and departmental maturity."
+      ],
+      "source_ids": ["canada-eha-teaching-case", "canada-tbs-policy-reset", "participant-course-notes"]
+    },
+    {
+      "id": "dubai-egovernment",
+      "title": "Dubai eGovernment: ambitious deadline, delivery infrastructure, and workforce transition",
+      "period": "Announced 2000; portal launched 2001",
+      "summary": "Dubai announced an early regional e-government initiative with an ambitious implementation window. The case illustrates the need for a delivery unit, phased planning, workforce preparation, visible sponsorship, and communication that reassures staff during rapid change.",
+      "facts": [
+        {
+          "text": "A peer-reviewed case study states that the initiative was announced in 2000 with an 18-month deadline and a target of 70% of services online, and that an implementation consultancy contract followed in 2001.",
+          "source_ids": ["dubai-wiley-2021"],
+          "verification": "peer_reviewed_verified"
+        },
+        {
+          "text": "A Digital Dubai publication, citing Geray and Salem (2012), describes an 18-month objective to enable key traditional services through the internet.",
+          "source_ids": ["dubai-digital-public-value"],
+          "verification": "secondary_verified"
+        },
+        {
+          "text": "Course material stated that all core services were to be digitised and that the portal went live in October 2001. The 'all core services' and exact October month are not confirmed by the sources checked for this repository; the verified target was 70% online within 18 months and launch occurred in 2001.",
+          "source_ids": ["participant-course-notes", "dubai-wiley-2021"],
+          "verification": "course_claim_corrected_or_qualified"
+        },
+        {
+          "text": "Sheikh Mohammed bin Rashid Al Maktoum was Crown Prince of Dubai at the 2000 announcement and became Ruler in January 2006. Calling him 'Ruler of Dubai' in a year-2000 narrative is anachronistic.",
+          "source_ids": ["uae-leaders-official"],
+          "verification": "primary_verified"
+        },
+        {
+          "text": "The formation of a Strategic Management Office, digital-literacy programmes, and inclusive reassurance messaging are reported in course material but were not independently verified against primary documents in this version.",
+          "source_ids": ["participant-course-notes"],
+          "verification": "course_only_unverified"
+        }
+      ],
+      "practices": [
+        "Pair a visible deadline with a dedicated delivery and coordination structure.",
+        "Translate a broad vision into near-term goals, shared values, and capability building.",
+        "Prepare staff through training and messages that address fear of being left behind.",
+        "Maintain visible sponsorship while avoiding an exclusively top-down change process."
+      ],
+      "limits": [
+        "The case is contextual to Dubai's resources, governance structure, and political economy.",
+        "The repository has not independently verified the SMO details, exact launch month, or long-run service outcomes."
+      ],
+      "source_ids": ["dubai-wiley-2021", "dubai-digital-public-value", "uae-leaders-official", "participant-course-notes"]
+    }
+  ]
+}
