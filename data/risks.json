@@ -1,0 +1,120 @@
+{
+  "schema_version": "0.1.0",
+  "groups": [
+    {"id": "performance-oversight", "name": "Performance and oversight"},
+    {"id": "ethics-rights-society", "name": "Ethics, rights and society"},
+    {"id": "information-integrity", "name": "Information integrity and security"}
+  ],
+  "risks": [
+    {
+      "id": "R01",
+      "group_id": "performance-oversight",
+      "name": "Generic or low-context outputs",
+      "description": "The system produces plausible but generic answers that miss local rules, citizen circumstances, or departmental context.",
+      "warning_signals": ["answers repeatedly ignore local policy exceptions", "staff copy outputs without checking", "citizens report that responses do not match their case"],
+      "control_ids": ["C11", "C07", "C08"],
+      "lever_ids": ["L4", "L3"],
+      "nist_functions": ["MAP", "MEASURE"]
+    },
+    {
+      "id": "R02",
+      "group_id": "performance-oversight",
+      "name": "Hallucinated facts or citations",
+      "description": "The model invents rules, dates, citations, benefits, or case statuses with confident language.",
+      "warning_signals": ["citations cannot be found", "outputs change key dates or eligibility thresholds", "errors only discovered after citizen action"],
+      "control_ids": ["C11", "C02", "C12"],
+      "lever_ids": ["L4", "L5"],
+      "nist_functions": ["MEASURE", "MANAGE"]
+    },
+    {
+      "id": "R03",
+      "group_id": "performance-oversight",
+      "name": "Lack of explainability or replicability",
+      "description": "A decision cannot be traced to data, rules, model version, or human review, making audit and contestation difficult.",
+      "warning_signals": ["no decision log", "reviewers cannot explain the output", "results change without a documented model update"],
+      "control_ids": ["C02", "C11", "C09"],
+      "lever_ids": ["L3", "L5"],
+      "nist_functions": ["GOVERN", "MEASURE"]
+    },
+    {
+      "id": "R04",
+      "group_id": "performance-oversight",
+      "name": "Oversight gaps and overreliance",
+      "description": "Humans nominally supervise but lack time, information, or authority to intervene, producing automation bias and rubber-stamping.",
+      "warning_signals": ["override rate near zero without evidence", "review times too short to read cases", "no named escalation owner"],
+      "control_ids": ["C06", "C11", "C05"],
+      "lever_ids": ["L2", "L5"],
+      "nist_functions": ["GOVERN", "MANAGE"]
+    },
+    {
+      "id": "R05",
+      "group_id": "performance-oversight",
+      "name": "Overconfidence under uncertainty",
+      "description": "The system communicates uncertain predictions as settled facts, discouraging human caution and citizen challenge.",
+      "warning_signals": ["no confidence or uncertainty display", "staff report being persuaded by tone rather than evidence", "edge cases routed as normal decisions"],
+      "control_ids": ["C11", "C07", "C12"],
+      "lever_ids": ["L4", "L1"],
+      "nist_functions": ["MEASURE", "MANAGE"]
+    },
+    {
+      "id": "R06",
+      "group_id": "ethics-rights-society",
+      "name": "Bias and discrimination",
+      "description": "Historical data, design choices, or representation gaps systematically disadvantage protected or underserved groups.",
+      "warning_signals": ["unequal error or approval rates by group", "training data omit rural, older, disabled, or minority users", "no equity testing before rollout"],
+      "control_ids": ["C01", "C09", "C08"],
+      "lever_ids": ["L5", "L1"],
+      "nist_functions": ["MAP", "MEASURE"]
+    },
+    {
+      "id": "R07",
+      "group_id": "ethics-rights-society",
+      "name": "Rights violations and unlawful use",
+      "description": "Use conflicts with privacy, due process, equality, expression, or other legal obligations, including prohibited social-scoring-like practices.",
+      "warning_signals": ["no legal or human-rights assessment", "purpose expands beyond original consent", "no appeal or remedy route"],
+      "control_ids": ["C01", "C02", "C12"],
+      "lever_ids": ["L5", "L3"],
+      "nist_functions": ["GOVERN", "MANAGE"]
+    },
+    {
+      "id": "R08",
+      "group_id": "ethics-rights-society",
+      "name": "Skill displacement and workforce anxiety",
+      "description": "Automation changes tasks and jobs without reskilling, role redesign, or transition support, triggering resistance and loss of institutional knowledge.",
+      "warning_signals": ["staff fear being replaced", "attrition among experienced reviewers", "training limited to tool clicks"],
+      "control_ids": ["C07", "C08", "C06"],
+      "lever_ids": ["L4", "L2"],
+      "nist_functions": ["GOVERN", "MANAGE"]
+    },
+    {
+      "id": "R09",
+      "group_id": "ethics-rights-society",
+      "name": "Environmental sustainability impact",
+      "description": "Model training, inference, and hardware procurement create energy, water, and waste impacts that are not measured or justified.",
+      "warning_signals": ["no compute or hardware inventory", "large model used for simple tasks", "no efficiency or retirement criteria"],
+      "control_ids": ["C03", "C05"],
+      "lever_ids": ["L2"],
+      "nist_functions": ["MEASURE", "MANAGE"]
+    },
+    {
+      "id": "R10",
+      "group_id": "information-integrity",
+      "name": "Misinformation and manipulated content",
+      "description": "Generated or altered public communications, chatbot answers, or evidence materials spread false or misleading information.",
+      "warning_signals": ["unreviewed AI-generated public messages", "no content provenance or labelling", "citizens act on incorrect guidance"],
+      "control_ids": ["C02", "C11", "C12"],
+      "lever_ids": ["L3", "L5"],
+      "nist_functions": ["MAP", "MANAGE"]
+    },
+    {
+      "id": "R11",
+      "group_id": "information-integrity",
+      "name": "Privacy breach and weak cybersecurity",
+      "description": "Sensitive citizen or case data are exposed through weak access control, logging, vendor systems, prompts, or unavailable services after an attack.",
+      "warning_signals": ["shared accounts or excessive permissions", "no encryption, backup, or incident plan", "staff paste personal data into public models"],
+      "control_ids": ["C09", "C10", "C01"],
+      "lever_ids": ["L5", "L1"],
+      "nist_functions": ["GOVERN", "MEASURE", "MANAGE"]
+    }
+  ]
+}

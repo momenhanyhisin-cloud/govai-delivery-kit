@@ -1,0 +1,109 @@
+{
+  "schema_version": "0.1.0",
+  "scale": {
+    "0": "Absent or ad hoc: no consistent owner, record, or process.",
+    "1": "Documented but static: rules exist, yet implementation, ownership, or updating is weak.",
+    "2": "Implemented and monitored: owners, controls, metrics, and review cadence operate in practice.",
+    "3": "Adaptive and participatory: feedback, independent challenge, iteration, and remedy demonstrably improve outcomes."
+  },
+  "domains": [
+    {
+      "id": "D1",
+      "name": "Purpose and public value",
+      "question": "Is each AI use tied to a defined public purpose, lawful authority, and measurable citizen outcome rather than technology adoption for its own sake?",
+      "levels": [
+        "No clear purpose or legal basis; use cases emerge from vendor interest.",
+        "Purpose is stated in documents but outcomes and authority are not checked.",
+        "Purpose, legal basis, beneficiaries, and success measures are approved and reviewed.",
+        "Purpose is re-tested with users and frontline staff; uses are changed or stopped when value or rights risks outweigh benefits."
+      ],
+      "control_ids": ["C01", "C03", "C05"],
+      "lever_ids": ["L2", "L5"],
+      "evidence_prompts": ["approved business case", "legal-authority memo", "citizen outcome metrics", "decision to pause or retire a system"]
+    },
+    {
+      "id": "D2",
+      "name": "Privacy, security and resilience by design",
+      "question": "Are data minimisation, access control, encryption, logging, backup, incident response, and service continuity built into procurement and operation?",
+      "levels": [
+        "Security and privacy are treated as after-the-fact IT checks.",
+        "Policies exist but technical controls, tests, or response plans are incomplete.",
+        "Controls are implemented, tested, logged, and assigned to named owners.",
+        "Drills, audits, incidents, and recovery tests continuously improve controls and citizen communication."
+      ],
+      "control_ids": ["C09", "C10", "C04"],
+      "lever_ids": ["L5", "L1"],
+      "evidence_prompts": ["data-flow diagram", "access review log", "penetration test or audit", "incident and continuity plan"]
+    },
+    {
+      "id": "D3",
+      "name": "Deliberate human and operational oversight",
+      "question": "Is the human role deliberately designed for each risk level, with enough time, information, authority, and escalation paths to intervene?",
+      "levels": [
+        "AI outputs are accepted automatically or oversight is undefined.",
+        "Human review exists on paper but reviewers lack time, training, or override authority.",
+        "Oversight model, override logs, escalation, and suspension criteria are operational.",
+        "Override patterns, near misses, and appeals feed model, workflow, and training changes."
+      ],
+      "control_ids": ["C06", "C11", "C12"],
+      "lever_ids": ["L2", "L4", "L5"],
+      "evidence_prompts": ["oversight RACI", "override and escalation logs", "appeal outcomes", "suspension criteria"]
+    },
+    {
+      "id": "D4",
+      "name": "Regulatory monitoring and responsible procurement",
+      "question": "Does the organisation track applicable AI, data, procurement, and sector rules and translate them into vendor requirements and contract terms?",
+      "levels": [
+        "No one tracks applicable rules or vendor obligations.",
+        "Rules are known but not translated into procurement or contract language.",
+        "Risk tiering, due diligence, contracts, and supplier monitoring are in place.",
+        "Regulatory changes and supplier incidents trigger contract review, exit planning, and cross-agency learning."
+      ],
+      "control_ids": ["C03", "C04", "C01"],
+      "lever_ids": ["L2", "L5"],
+      "evidence_prompts": ["regulatory register", "procurement risk clauses", "supplier audit reports", "exit and data-portability plan"]
+    },
+    {
+      "id": "D5",
+      "name": "Stakeholder inclusion and contestability",
+      "question": "Are citizens, frontline staff, affected groups, and oversight bodies able to shape design, understand decisions, and challenge outcomes?",
+      "levels": [
+        "Design is internal and users are informed only at launch.",
+        "Consultation occurs but feedback is not documented or acted upon.",
+        "Participation, notices, explanations, and appeal channels operate for major systems.",
+        "Underrepresented groups and frontline feedback demonstrably change design, and remedy data are published or reviewed."
+      ],
+      "control_ids": ["C02", "C08", "C12"],
+      "lever_ids": ["L1", "L3"],
+      "evidence_prompts": ["stakeholder map", "co-design record", "citizen notice", "appeal and correction log"]
+    },
+    {
+      "id": "D6",
+      "name": "Trust-building leadership behaviours",
+      "question": "Do leaders communicate honestly, listen to resistance, keep commitments, support learning from failure, and avoid blame-only reactions?",
+      "levels": [
+        "Leadership relies on top-down mandates and punishes bad news.",
+        "Leaders communicate vision but do not close feedback loops.",
+        "Listening sessions, local-manager communication, training, and visible follow-through are scheduled.",
+        "Trust indicators and feedback alter plans; leaders admit uncertainty and share accountability for failures."
+      ],
+      "control_ids": ["C07", "C08", "C12"],
+      "lever_ids": ["L1", "L3", "L4"],
+      "evidence_prompts": ["feedback-to-action log", "manager briefing pack", "training completion and practice results", "post-incident review actions"]
+    },
+    {
+      "id": "D7",
+      "name": "Cross-boundary collaboration and adaptive delivery",
+      "question": "Are agencies, departments, vendors, unions, auditors, and external partners aligned through shared outcomes, data, governance, and iterative delivery?",
+      "levels": [
+        "Units work in silos with conflicting metrics and duplicate systems.",
+        "Coordination meetings exist but lack shared data, owners, or decisions.",
+        "Shared outcomes, interfaces, RACI, and delivery cadence are operational.",
+        "A small cross-boundary loop detects risk early, iterates indicators, and scales what works while preserving local context."
+      ],
+      "control_ids": ["C05", "C06", "C08"],
+      "lever_ids": ["L2", "L5"],
+      "evidence_prompts": ["shared service dashboard", "RACI", "interface/data agreements", "iteration history and scale decision"]
+    }
+  ]
+}
