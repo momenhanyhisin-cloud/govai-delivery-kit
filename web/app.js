@@ -2,12 +2,17 @@
 (function () {
   "use strict";
 
-  const D = window.GOVAI_DATA;
-  if (!D) {
-    document.body.innerHTML = "<main class='wrap'><h1>Data bundle missing</h1><p>Run <code>python3 tools/build_web_data.py</code> or ensure <code>web/data.js</code> exists.</p></main>";
-    return;
+  const DATA_FILES = ["sources", "controls", "levers", "risks", "domains", "cases"];
+
+  function showDataError(message) {
+    document.body.innerHTML = "<main class='wrap'><h1>Data could not be loaded</h1>" +
+      "<p>" + message + "</p>" +
+      "<p>From the repository root, run <code>python3 -m http.server 8000</code> and open " +
+      "<code>http://localhost:8000/web/</code>. Alternatively run " +
+      "<code>python3 tools/build_web_data.py</code> and open <code>web/index.html</code> directly.</p></main>";
   }
 
+  function start(D) {
   const byId = (items) => Object.fromEntries(items.map((x) => [x.id, x]));
   const controls = byId(D.controls.controls);
   const levers = byId(D.levers.levers);
@@ -142,7 +147,7 @@
 
     const weak = answered.filter((d) => state.scores[d.id] <= 1);
     if (!answered.length) {
-      out.innerHTML = "<p>Answer at least one domain to see suggested controls and practices.</p>";
+      out.innerHTML = "<p>Answer at least one domain to see suggested controls and leadership practices.</p>";
       state.report = "";
       return;
     }
@@ -370,4 +375,20 @@
   renderDomains();
   updateResult();
   renderRisks();
+  }
+
+  if (window.GOVAI_DATA) {
+    start(window.GOVAI_DATA);
+  } else {
+    Promise.all(DATA_FILES.map((name) =>
+      fetch(`../data/${name}.json`).then((response) => {
+        if (!response.ok) throw new Error(`Missing ${name}.json`);
+        return response.json();
+      })
+    )).then(([sources, controls, levers, risks, domains, cases]) => {
+      start({ sources, controls, levers, risks, domains, cases });
+    }).catch(() => {
+      showDataError("The JSON data files could not be fetched. This usually happens when the page is opened directly from disk without a generated bundle.");
+    });
+  }
 })();
