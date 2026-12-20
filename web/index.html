@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GovAI Delivery Kit — Public-sector AI governance implementation checker</title>
+  <meta name="description" content="An evidence-traced, local-first toolkit mapping public-sector AI risks to controls, leadership practices, and an adaptive-oversight maturity check.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow">Open-source implementation toolkit · v0.1.0</p>
+      <h1>GovAI Delivery Kit</h1>
+      <p class="lede">Turn AI ethics principles into auditable public-sector delivery actions. The checker runs entirely in your browser; no answers are uploaded.</p>
+      <nav class="tabs" aria-label="Tool sections">
+        <button class="tab is-active" data-tab="assessment" type="button">Maturity check</button>
+        <button class="tab" data-tab="risks" type="button">Risk–control map</button>
+        <button class="tab" data-tab="evidence" type="button">Evidence &amp; cases</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="assessment" class="panel is-active" aria-label="Maturity assessment">
+      <div class="panel-head">
+        <h2>Adaptive governance maturity check</h2>
+        <p>Seven domains use a 0–3 evidence-based scale. The result is a heuristic discussion tool, not a certification or legal compliance opinion.</p>
+      </div>
+      <div id="domain-list" class="domain-list"></div>
+
+      <div class="result-card" id="result-card" aria-live="polite">
+        <div class="score-row">
+          <div>
+            <p class="eyebrow">Indicative score</p>
+            <p class="score" id="score">Not started</p>
+          </div>
+          <div>
+            <p class="eyebrow">Maturity band</p>
+            <p class="band" id="band">—</p>
+          </div>
+        </div>
+        <div id="priority-output" class="priority-output">
+          <p>Answer at least one domain to see suggested controls and leadership practices.</p>
+        </div>
+        <div class="actions">
+          <button id="generate-report" class="primary" type="button">Generate Markdown report</button>
+          <button id="copy-report" type="button">Copy report</button>
+          <button id="download-report" type="button">Download .md</button>
+          <button id="reset" class="ghost" type="button">Reset</button>
+        </div>
+        <pre id="report-preview" class="report-preview" hidden></pre>
+      </div>
+    </section>
+
+    <section id="risks" class="panel" aria-label="Risk control map" hidden>
+      <div class="panel-head">
+        <h2>Risk–control–leadership map</h2>
+        <p>Eleven recurring public-sector AI risks, linked to operational controls and delivery practices. Filter by group or text.</p>
+        <input id="risk-search" class="search" type="search" placeholder="Search risks, signals, controls…" aria-label="Search risks">
+      </div>
+      <div id="risk-list" class="card-grid"></div>
+    </section>
+
+    <section id="evidence" class="panel" aria-label="Evidence and cases" hidden>
+      <div class="panel-head">
+        <h2>Evidence log and verified cases</h2>
+        <p>Every external claim carries a source and verification status. Course-only or corrected claims remain visible rather than being presented as settled fact.</p>
+      </div>
+      <div id="case-list" class="case-list"></div>
+      <h3>Sources</h3>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>ID</th><th>Source</th><th>Tier</th><th>Status</th></tr>
+          </thead>
+          <tbody id="source-table"></tbody>
+        </table>
+      </div>
+      <p class="disclaimer">Independent educational project. Not affiliated with UNESCO, the University of Oxford, NIST, the EU, the Government of Canada, or any case organisation. Not legal advice.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>MIT-licensed code; written content under CC BY 4.0. Source data and validation scripts are in the repository.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
