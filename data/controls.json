@@ -1,0 +1,123 @@
+{
+  "schema_version": "0.1.0",
+  "families": [
+    {
+      "id": "legal-rights",
+      "name": "Legal and rights protection",
+      "description": "Binding and normative obligations that set permissible uses, lawful basis, human oversight, transparency, and remedy."
+    },
+    {
+      "id": "policy-management",
+      "name": "Policy, lifecycle and performance management",
+      "description": "Organisational rules covering purpose, procurement, risk assessment, service standards, metrics, audit, and review."
+    },
+    {
+      "id": "people-stewardship",
+      "name": "People, capability and stewardship",
+      "description": "Training, roles, stakeholder participation, accountability, and practices that make rules usable in daily work."
+    },
+    {
+      "id": "technical-design",
+      "name": "Technical and operational design",
+      "description": "Privacy and security by design, data quality, logging, human-oversight interfaces, testing, monitoring, and incident response."
+    }
+  ],
+  "controls": [
+    {
+      "id": "C01",
+      "family_id": "legal-rights",
+      "name": "Lawful purpose and rights screening",
+      "description": "Screen each AI use against legal authority, human-rights impact, proportionality, and prohibited practices before procurement or deployment.",
+      "evidence_artifacts": ["legal-basis memo", "human-rights impact assessment", "go/no-go decision record"],
+      "source_ids": ["unesco-ai-ethics-2021", "eu-ai-act-ec"]
+    },
+    {
+      "id": "C02",
+      "family_id": "legal-rights",
+      "name": "Transparency, explanation and contestability",
+      "description": "Tell people when AI is used, explain decisions at an appropriate level, and provide a route to request review or appeal.",
+      "evidence_artifacts": ["citizen notice", "decision explanation template", "appeal and correction log"],
+      "source_ids": ["unesco-ai-ethics-2021", "nist-ai-rmf-core"]
+    },
+    {
+      "id": "C03",
+      "family_id": "policy-management",
+      "name": "Use-case inventory and risk tiering",
+      "description": "Maintain a public-sector AI inventory, classify use cases by impact and risk, and assign proportionate review depth.",
+      "evidence_artifacts": ["AI inventory", "risk register", "tiering criteria"],
+      "source_ids": ["eu-ai-act-ec", "nist-ai-rmf-1"]
+    },
+    {
+      "id": "C04",
+      "family_id": "policy-management",
+      "name": "Procurement and vendor accountability",
+      "description": "Write data, audit, security, accuracy, exit, and human-oversight requirements into contracts; avoid transferring public accountability to vendors.",
+      "evidence_artifacts": ["procurement risk checklist", "contract clauses", "vendor due-diligence file"],
+      "source_ids": ["participant-course-notes", "eu-ai-act-ec"]
+    },
+    {
+      "id": "C05",
+      "family_id": "policy-management",
+      "name": "Adaptive performance and risk monitoring",
+      "description": "Track service outcomes, backlogs, user experience, model drift, incidents, and capacity gaps in a review cadence that supports early intervention rather than retrospective blame.",
+      "evidence_artifacts": ["service-health dashboard", "quarterly review minutes", "remediation tracker"],
+      "source_ids": ["canada-eha-teaching-case", "nist-ai-rmf-core"]
+    },
+    {
+      "id": "C06",
+      "family_id": "people-stewardship",
+      "name": "Role clarity and named accountability",
+      "description": "Define accountable owners, data stewards, product owners, oversight bodies, and escalation paths; retain final decision authority with humans for high-impact acts.",
+      "evidence_artifacts": ["RACI matrix", "role descriptions", "delegation schedule"],
+      "source_ids": ["nist-ai-rmf-1", "unesco-ai-ethics-2021"]
+    },
+    {
+      "id": "C07",
+      "family_id": "people-stewardship",
+      "name": "Targeted learning and internal help capacity",
+      "description": "Use role-specific, spaced, practice-based training and prepare help-desk and frontline experts before rollout, not only generic awareness sessions.",
+      "evidence_artifacts": ["training-needs analysis", "practice scenarios", "help-desk runbook"],
+      "source_ids": ["participant-course-notes"]
+    },
+    {
+      "id": "C08",
+      "family_id": "people-stewardship",
+      "name": "Stakeholder and frontline participation",
+      "description": "Involve staff, affected communities, unions, civil society, and oversight bodies in problem definition, testing, and feedback loops.",
+      "evidence_artifacts": ["stakeholder map", "co-design sessions", "feedback synthesis and responses"],
+      "source_ids": ["canada-eha-teaching-case", "unesco-ai-ethics-2021"]
+    },
+    {
+      "id": "C09",
+      "family_id": "technical-design",
+      "name": "Data governance, quality and minimisation",
+      "description": "Control data quality, provenance, access, retention, purpose limitation, and representativeness; treat operational data as a governed public asset.",
+      "evidence_artifacts": ["data catalog", "retention schedule", "quality and bias checks"],
+      "source_ids": ["unesco-ai-ethics-2021", "nist-ai-rmf-1"]
+    },
+    {
+      "id": "C10",
+      "family_id": "technical-design",
+      "name": "Privacy, security and resilience by design",
+      "description": "Apply access control, encryption, logging, backup, redundancy, incident response, and continuity planning across confidentiality, integrity, and availability.",
+      "evidence_artifacts": ["threat model", "security test report", "incident and continuity plan"],
+      "source_ids": ["nist-ai-rmf-1", "participant-course-notes"]
+    },
+    {
+      "id": "C11",
+      "family_id": "technical-design",
+      "name": "Human oversight and evaluation interfaces",
+      "description": "Design interfaces that show confidence and uncertainty, support review, prevent automation bias, log overrides, and enable suspension when harm is detected.",
+      "evidence_artifacts": ["oversight workflow", "override log", "evaluation and red-team report"],
+      "source_ids": ["eu-ai-act-ec", "nist-ai-rmf-core"]
+    },
+    {
+      "id": "C12",
+      "family_id": "policy-management",
+      "name": "Incident response, remedy and learning",
+      "description": "Define disclosure, suspension, compensation or correction, post-incident review, and rule-update processes; convert incidents into controls and training cases.",
+      "evidence_artifacts": ["incident runbook", "remedy log", "post-incident action plan"],
+      "source_ids": ["nist-ai-rmf-core", "participant-course-notes"]
+    }
+  ]
+}

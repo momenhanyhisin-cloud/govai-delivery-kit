@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "note": "Delivery levers are leadership behaviours that make controls work. L1-L4 are reported by the source course as findings from a research synthesis; this repository has not independently re-run that analysis. L5 is a case-informed practice added from the Canada EHA teaching case and is labelled separately.",
+  "levers": [
+    {
+      "id": "L1",
+      "name": "Trust-based relationships",
+      "evidence_status": "course_reported_research_synthesis",
+      "description": "Build credibility through listening, keeping commitments, acknowledging unspoken concerns, and protecting sources where appropriate.",
+      "actions": ["frontline listening sessions with visible follow-up", "sponsor communicates what will and will not change", "track whether commitments are closed"]
+    },
+    {
+      "id": "L2",
+      "name": "Real ownership of change",
+      "evidence_status": "course_reported_research_synthesis",
+      "description": "Transfer ownership to the managers and teams who must deliver the change instead of leaving design to a central project team.",
+      "actions": ["name delivery owners with decision rights", "joint problem-solving workshops with time-boxed outputs", "remove blockers rather than writing more recommendations"]
+    },
+    {
+      "id": "L3",
+      "name": "Communication through dialogue",
+      "evidence_status": "course_reported_research_synthesis",
+      "description": "Use targeted, two-way communication by audience and phase; line managers are key interpreters, not only central communications staff.",
+      "actions": ["map messages to employee, partner, and public needs", "equip managers with answers to local concerns", "listen first and explain personal impact clearly"]
+    },
+    {
+      "id": "L4",
+      "name": "Targeted practical training",
+      "evidence_status": "course_reported_research_synthesis",
+      "description": "Use spaced, active, role-specific practice rather than one-off lectures; prepare help-desk and peer support alongside end users.",
+      "actions": ["short repeated sessions using real cases", "safe practice environment and coaching", "train internal support before rollout"]
+    },
+    {
+      "id": "L5",
+      "name": "Enabling, adaptive oversight",
+      "evidence_status": "teaching_case_informed",
+      "description": "Shift central oversight from static compliance judgement to timely shared sense-making, qualitative context, capacity-gap diagnosis, and joint problem solving.",
+      "actions": ["start with a small high-risk service set", "iterate indicators with delivery departments", "separate learning reviews from punitive performance judgement where legally possible"]
+    }
+  ]
+}
