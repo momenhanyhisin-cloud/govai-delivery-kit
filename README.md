@@ -43,24 +43,25 @@ This repository turns that last-mile problem into structured, inspectable data a
 
 ### Use the web tool
 
-Open [`web/index.html`](web/index.html) directly in a modern browser. It works from `file://` because the data is bundled in `web/data.js`.
-
-To serve it locally:
+Serve the repository root with Python and open `http://localhost:8000/web/`:
 
 ```bash
-cd web
 python3 -m http.server 8000
-# open http://localhost:8000
 ```
 
-### Validate and rebuild the data bundle
+The page loads the JSON files directly. To open `web/index.html` from `file://`, first generate the local bundle:
 
 ```bash
-python3 tools/validate.py
 python3 tools/build_web_data.py
 ```
 
-The validator uses only the Python standard library.
+### Validate the data
+
+```bash
+python3 tools/validate.py
+```
+
+The validator uses only the Python standard library. After changing JSON files, run `python3 tools/build_web_data.py` if you use the bundled local mode.
 
 ## Repository structure
 

@@ -30,21 +30,25 @@ BCG 2022 年一篇公共部门数字化文章援引其 Digital Strategy Roadmap 
 
 ## 快速开始
 
-直接用浏览器打开 `web/index.html`。数据已打包进 `web/data.js`，从本地文件打开也能运行。
+在仓库根目录启动静态服务器，然后打开 `http://localhost:8000/web/`：
 
 ```bash
-cd web
 python3 -m http.server 8000
 ```
 
-数据修改后重新校验和打包：
+网页会直接读取 JSON 数据。如果要通过 `file://` 直接双击打开 `web/index.html`，先在本地生成数据包：
 
 ```bash
-python3 tools/validate.py
 python3 tools/build_web_data.py
 ```
 
-校验器只使用 Python 标准库。
+校验数据：
+
+```bash
+python3 tools/validate.py
+```
+
+校验器只使用 Python 标准库。修改 JSON 后，如使用打包模式，请重新运行 `python3 tools/build_web_data.py`。
 
 ## 核心模型
 
