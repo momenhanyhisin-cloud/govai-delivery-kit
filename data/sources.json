@@ -1,0 +1,136 @@
+{
+  "schema_version": "0.1.0",
+  "accessed_date": "2026-12-20",
+  "sources": [
+    {
+      "id": "unesco-ai-ethics-2021",
+      "title": "Recommendation on the Ethics of Artificial Intelligence",
+      "publisher": "UNESCO",
+      "year": 2021,
+      "url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics",
+      "evidence_tier": "A",
+      "verification": "primary_verified",
+      "note": "Adopted by 193 member states on 23 November 2021; soft-law recommendation with four core values and policy action areas."
+    },
+    {
+      "id": "unesco-competency-framework",
+      "title": "AI and Digital Transformation Competency Framework for Civil Servants",
+      "publisher": "UNESCO",
+      "year": null,
+      "url": "https://www.unesco.org/en/digital-competency-framework",
+      "evidence_tier": "A",
+      "verification": "url_recorded_not_refetched",
+      "note": "URL recorded from course materials; content and version should be rechecked before citing specific competency levels."
+    },
+    {
+      "id": "nist-ai-rmf-1",
+      "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0), NIST AI 100-1",
+      "publisher": "U.S. National Institute of Standards and Technology",
+      "year": 2023,
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "evidence_tier": "A",
+      "verification": "primary_verified",
+      "note": "Released 26 January 2023. Voluntary framework; core functions are GOVERN, MAP, MEASURE, MANAGE."
+    },
+    {
+      "id": "nist-ai-rmf-core",
+      "title": "AI RMF Core: Map, Measure, Manage subcategories",
+      "publisher": "NIST AI Resource Center",
+      "year": null,
+      "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+      "evidence_tier": "A",
+      "verification": "primary_verified",
+      "note": "Used to align feedback, incident tracking, and affected-community appeal mechanisms."
+    },
+    {
+      "id": "eu-ai-act-ec",
+      "title": "AI Act: regulatory framework and risk-based approach",
+      "publisher": "European Commission",
+      "year": 2024,
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "evidence_tier": "A",
+      "verification": "primary_verified",
+      "note": "Regulation (EU) 2024/1689 entered into force on 1 August 2024. Implementation dates are phased and have been amended; check the official timeline before relying on a specific deadline."
+    },
+    {
+      "id": "eu-ai-act-eurlex",
+      "title": "Rules for trustworthy artificial intelligence in the EU (EUR-Lex summary)",
+      "publisher": "European Union",
+      "year": null,
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=LEGISSUM%3A4762484",
+      "evidence_tier": "A",
+      "verification": "primary_verified",
+      "note": "Legal summary of Regulation (EU) 2024/1689, including risk categories and application dates."
+    },
+    {
+      "id": "bcg-public-sector-2022",
+      "title": "Digital Government Transformation in the Middle East",
+      "publisher": "Boston Consulting Group",
+      "year": 2022,
+      "url": "https://www.bcg.com/publications/2022/government-digital-trasformation-in-the-middle-east",
+      "evidence_tier": "B",
+      "verification": "secondary_verified",
+      "note": "Reports BCG Digital Strategy Roadmap finding that about 20% of public-sector transformations met goals versus a reported 30% cross-industry private-sector average. Survey wording and sample should be checked before academic reuse."
+    },
+    {
+      "id": "canada-eha-teaching-case",
+      "title": "Iterating towards Insight: Developing the Enterprise Health Approach to Improve Service Oversight for the Government of Canada",
+      "publisher": "Treasury Board of Canada Secretariat (teaching case by Christine Lau, Natasha D'Souza, Miranda Dyck)",
+      "year": 2025,
+      "url": "https://static1.squarespace.com/static/5ed8c740a6a9d0424ae19e02/t/68873fa914b2af115e4c622e/1753694121603/Christine+Lau+-+Iterating+towards+Insights_+Developing+the+Enterprise+Health+Approach+for+the+Government+of+Canada.pdf",
+      "evidence_tier": "C",
+      "verification": "primary_case_verified",
+      "note": "Official-practitioner teaching case. Describes the June 2022 task-force context, HIHR services, and initial indicators: volume, service-standard performance, backlog, and client satisfaction."
+    },
+    {
+      "id": "canada-tbs-policy-reset",
+      "title": "Modernizing the Policy on Service and Digital",
+      "publisher": "Government of Canada / Treasury Board of Canada Secretariat",
+      "year": null,
+      "url": "https://www.canada.ca/en/government/system/digital-government/policies-standards/modernizing-policy-service-digital.html",
+      "evidence_tier": "A",
+      "verification": "url_recorded_not_refetched",
+      "note": "Official policy-reset page; the French-language URL was returned by search. English URL pattern recorded for later verification."
+    },
+    {
+      "id": "dubai-wiley-2021",
+      "title": "E-government through the lens of trading zones: A case of e-government implementation in Dubai",
+      "publisher": "The Electronic Journal of Information Systems in Developing Countries (Wiley)",
+      "year": 2021,
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/isd2.12156",
+      "evidence_tier": "A",
+      "verification": "peer_reviewed_verified",
+      "note": "States that the initiative was announced in 2000 with an 18-month deadline and a target of 70% of services online; an implementation contract followed in 2001."
+    },
+    {
+      "id": "dubai-digital-public-value",
+      "title": "A Smart City for Public Value: Digital Transformation through Agile Governance — The Case of Smart Dubai",
+      "publisher": "Digital Dubai Authority",
+      "year": null,
+      "url": "https://www.digitaldubai.ae/docs/default-source/publications/a-smart-city-for-public-value.pdf?sfvrsn=80a5015b_0",
+      "evidence_tier": "C",
+      "verification": "secondary_verified",
+      "note": "Cites Geray and Salem (2012) for the 18-month objective to enable key traditional services online."
+    },
+    {
+      "id": "uae-leaders-official",
+      "title": "H.H. Sheikh Mohammed bin Rashid Al Maktoum — official timeline",
+      "publisher": "Official Platform of the UAE Government",
+      "year": 2024,
+      "url": "https://u.ae/en/about-the-uae/the-uae-government/government-leaders/h-h-sheikh-mohammed-bin-rashid-al-maktoum",
+      "evidence_tier": "A",
+      "verification": "primary_verified",
+      "note": "He was Crown Prince of Dubai from January 1995 and became Ruler on 4 January 2006. References to him as 'Ruler' at the year-2000 launch are anachronistic."
+    },
+    {
+      "id": "participant-course-notes",
+      "title": "Participant notes from an online public-sector AI and digital transformation programme",
+      "publisher": "Independent study notes; course materials not reproduced",
+      "year": 2026,
+      "url": null,
+      "evidence_tier": "D",
+      "verification": "author_synthesis",
+      "note": "Used only as a starting index. Every external statistic or case claim is re-sourced where possible. Course transcripts, slides, and screenshots are not included in this repository."
+    }
+  ]
+}
