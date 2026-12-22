@@ -1,0 +1,36 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate JSON data
+        run: python3 tools/validate.py
+      - name: Rebuild local web bundle
+        run: python3 tools/build_web_data.py
+      - name: Check generated bundle and browser script syntax
+        run: |
+          test -s web/data.js
+          grep -q "window.GOVAI_DATA" web/data.js
+          node --check web/app.js
+      - name: Page sanity
+        run: |
+          test -s web/index.html
+          test -s web/styles.css
+          grep -q "</html>" web/index.html
